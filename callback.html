@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Login Kit redirect page for Meja Penjelas Uploader.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>TikTok sign-in result | Meja Penjelas Uploader</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<strong>Meja Penjelas Uploader</strong>
+<a href="index.html">Home</a>
+<a href="terms.html">Terms of Service</a>
+<a href="privacy.html">Privacy Policy</a>
+</header>
+<main>
+<h1>TikTok sign-in result</h1>
+<p id="message">This page needs JavaScript to show the authorization code.</p>
+<div id="code-box" class="box" hidden>
+<p><strong>code</strong></p>
+<code id="code"></code>
+<p><button id="copy" type="button">Copy code</button> <span id="copied" role="status"></span></p>
+</div>
+<div id="details" class="box" hidden></div>
+<p class="muted">The code is temporary and can be used once. Keep it private. This page does not store it or send it anywhere.</p>
+<script src="callback.js"></script>
+</main>
+<footer>
+<span>Operated by <a href="https://github.com/Muhajir01">Muhajir01</a>. Not affiliated with or endorsed by TikTok.</span>
+</footer>
+</body>
+</html>
